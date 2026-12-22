@@ -12,7 +12,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1",
-    "supplier_sku": "FF-TOM-ROMA",
+    "supplier_sku": "MG-TOM-ROMA",
     "units": {
       "purchase_unit": "kg",
       "pack_size": 5,
@@ -81,7 +81,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa2",
-    "supplier_sku": "VP-CB-FILLET",
+    "supplier_sku": "CH-CB-FILLET",
     "units": {
       "purchase_unit": "kg",
       "pack_size": 2,
@@ -145,7 +145,7 @@
     "sku": "dairy-coconut-400ml",
     "name": "Coconut milk",
     "name_de": "Kokosmilch",
-    "brand": "Island Goods",
+    "brand": "Lantern Can Co",
     "kind": "ingredient",
     "category": "beverages",
     "subcategory": "plant milk",
@@ -154,7 +154,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa3",
-    "supplier_sku": "IG-COCO-400",
+    "supplier_sku": "LC-COCO-400",
     "units": {
       "purchase_unit": "case",
       "pack_size": 24,
@@ -223,7 +223,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa4",
-    "supplier_sku": "RH-JAS-25",
+    "supplier_sku": "SG-JAS-25",
     "units": {
       "purchase_unit": "pack",
       "pack_size": 25,
@@ -290,7 +290,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1",
-    "supplier_sku": "FF-SHALLOT",
+    "supplier_sku": "MG-SHALLOT",
     "units": {
       "purchase_unit": "kg",
       "pack_size": 5,
@@ -347,7 +347,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa5",
-    "supplier_sku": "OC-SAL-FILLET",
+    "supplier_sku": "TG-SAL-FILLET",
     "units": {
       "purchase_unit": "kg",
       "pack_size": 1,
@@ -415,7 +415,7 @@
     "recipe_eligible": true,
     "active": true,
     "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa6",
-    "supplier_sku": "KS-OIL-PALM-10",
+    "supplier_sku": "BP-OIL-PALM-10",
     "units": {
       "purchase_unit": "can",
       "pack_size": 10,
