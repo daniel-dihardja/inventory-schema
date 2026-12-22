@@ -1,6 +1,6 @@
 {
   "name": "@menuyukti/inventory-spec",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Inventory specification: JSON Schemas, TypeScript types, suppliers, catalog, recipes, and kitchen example state",
   "type": "module",

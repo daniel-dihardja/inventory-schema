@@ -41,7 +41,7 @@ inventory/
 
 | Artifact | Role |
 | --- | --- |
-| `packages/spec/schemas/*.schema.json` | Canonical shapes for suppliers, catalog items, recipes, board, tracked items, and events |
+| `packages/spec/schemas/*.schema.json` | Canonical shapes for suppliers, catalog items, recipes, board, tracked items, and events. Spec version `0.2.0` |
 | `packages/spec/types.ts` | TypeScript types aligned with those schemas |
 | `packages/spec/examples/kitchen/` | One valid instance (kitchen receiving board) |
 

@@ -1,6 +1,6 @@
 # `@menuyukti/inventory-spec`
 
-Canonical inventory specification for menuyukti.
+Canonical inventory specification for menuyukti. The spec version is `0.2.0`.
 
 - **`schemas/`** holds JSON Schema (draft 2020-12) for suppliers, catalog items, recipes, the board, tracked items, and events.
 - **`examples/kitchen/`** holds a kitchen-receiving instance that validates against the schemas.
