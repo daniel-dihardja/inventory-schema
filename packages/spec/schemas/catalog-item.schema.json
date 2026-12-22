@@ -1,0 +1,399 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "catalog-item.schema.json",
+  "title": "InventoryCatalogItem",
+  "description": "Restaurant product master. Catalog items describe what the kitchen buys and uses; board stock is a separate tracked item.",
+  "type": "object",
+  "required": [
+    "id",
+    "sku",
+    "name",
+    "kind",
+    "category",
+    "base_unit",
+    "recipe_eligible",
+    "active",
+    "allergens",
+    "traces",
+    "flavor_enhancers",
+    "dietary_flags",
+    "units",
+    "storage",
+    "created_at",
+    "updated_at"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": { "recipe_eligible": { "const": true } },
+        "required": ["recipe_eligible"]
+      },
+      "then": {
+        "properties": {
+          "units": { "required": ["purchase_unit", "pack_size", "recipe_unit"] }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "sku": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "name_de": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "brand": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "manufacturer": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "gtin": {
+      "type": "string",
+      "pattern": "^[0-9]{8}$|^[0-9]{12,14}$"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "ingredient",
+        "beverage",
+        "prepared",
+        "packaging",
+        "cleaning",
+        "equipment",
+        "other"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "produce",
+        "meat",
+        "poultry",
+        "seafood",
+        "dairy",
+        "eggs",
+        "bakery",
+        "dry_goods",
+        "grains",
+        "spices",
+        "oils",
+        "sauces",
+        "beverages",
+        "frozen",
+        "prepared",
+        "packaging",
+        "cleaning",
+        "other"
+      ]
+    },
+    "subcategory": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "base_unit": {
+      "type": "string",
+      "enum": [
+        "kg",
+        "g",
+        "L",
+        "ml",
+        "pcs",
+        "bunch",
+        "clove",
+        "can",
+        "bottle",
+        "pack",
+        "case",
+        "tray",
+        "portion"
+      ]
+    },
+    "priority": { "type": "integer", "minimum": 1 },
+    "recipe_eligible": { "type": "boolean" },
+    "active": { "type": "boolean" },
+    "notes": { "type": "string" },
+    "default_supplier_id": { "type": "string", "format": "uuid" },
+    "supplier_sku": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "alternate_suppliers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["supplier_id"],
+        "properties": {
+          "supplier_id": { "type": "string", "format": "uuid" },
+          "supplier_sku": { "type": "string", "minLength": 1, "maxLength": 128 },
+          "unit_price": { "type": "number", "minimum": 0 },
+          "currency": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 3,
+            "pattern": "^[A-Z]{3}$"
+          },
+          "lead_time_days": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "units": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["purchase_unit", "pack_size"],
+      "properties": {
+        "purchase_unit": {
+          "type": "string",
+          "enum": [
+            "kg",
+            "g",
+            "L",
+            "ml",
+            "pcs",
+            "bunch",
+            "clove",
+            "can",
+            "bottle",
+            "pack",
+            "case",
+            "tray",
+            "portion"
+          ]
+        },
+        "pack_size": { "type": "number", "exclusiveMinimum": 0 },
+        "units_per_pack": { "type": "number", "exclusiveMinimum": 0 },
+        "recipe_unit": {
+          "type": "string",
+          "enum": [
+            "kg",
+            "g",
+            "L",
+            "ml",
+            "pcs",
+            "bunch",
+            "clove",
+            "can",
+            "bottle",
+            "pack",
+            "case",
+            "tray",
+            "portion"
+          ]
+        },
+        "density_g_per_ml": { "type": "number", "exclusiveMinimum": 0 },
+        "yield_percent": { "type": "number", "minimum": 0, "maximum": 100 },
+        "edible_portion_percent": { "type": "number", "minimum": 0, "maximum": 100 },
+        "catch_weight": { "type": "boolean" }
+      }
+    },
+    "costing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "unit_price": { "type": "number", "minimum": 0 },
+        "currency": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 3,
+          "pattern": "^[A-Z]{3}$"
+        },
+        "price_unit": {
+          "type": "string",
+          "enum": [
+            "kg",
+            "g",
+            "L",
+            "ml",
+            "pcs",
+            "bunch",
+            "clove",
+            "can",
+            "bottle",
+            "pack",
+            "case",
+            "tray",
+            "portion"
+          ]
+        },
+        "vat_rate": { "type": "number", "minimum": 0, "maximum": 100 },
+        "last_purchased_at": { "type": "string", "format": "date" }
+      }
+    },
+    "purchasing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "min_order_qty": { "type": "number", "minimum": 0 },
+        "order_multiple": { "type": "number", "exclusiveMinimum": 0 },
+        "lead_time_days": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "storage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zone"],
+      "properties": {
+        "zone": {
+          "type": "string",
+          "enum": [
+            "dry_store",
+            "pantry",
+            "walk_in_cooler",
+            "walk_in_freezer",
+            "reach_in_cooler",
+            "reach_in_freezer",
+            "prep_area",
+            "bar",
+            "ambient"
+          ]
+        },
+        "temp_min_c": { "type": "number" },
+        "temp_max_c": { "type": "number" },
+        "humidity_max_percent": { "type": "number", "minimum": 0, "maximum": 100 },
+        "shelf_life_days": { "type": "integer", "minimum": 0 },
+        "shelf_life_after_open_days": { "type": "integer", "minimum": 0 },
+        "requires_lot_tracking": { "type": "boolean" },
+        "requires_expiry_tracking": { "type": "boolean" },
+        "receiving_temp_max_c": { "type": "number" },
+        "haccp_notes": { "type": "string" }
+      }
+    },
+    "stock_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "par_level": { "type": "number", "minimum": 0 },
+        "reorder_point": { "type": "number", "minimum": 0 },
+        "max_qty": { "type": "number", "minimum": 0 },
+        "count_unit": {
+          "type": "string",
+          "enum": [
+            "kg",
+            "g",
+            "L",
+            "ml",
+            "pcs",
+            "bunch",
+            "clove",
+            "can",
+            "bottle",
+            "pack",
+            "case",
+            "tray",
+            "portion"
+          ]
+        }
+      }
+    },
+    "allergens": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "gluten",
+          "crustaceans",
+          "eggs",
+          "fish",
+          "peanuts",
+          "soy",
+          "milk",
+          "nuts",
+          "celery",
+          "mustard",
+          "sesame",
+          "sulphites",
+          "lupin",
+          "molluscs"
+        ]
+      }
+    },
+    "traces": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "gluten",
+          "crustaceans",
+          "eggs",
+          "fish",
+          "peanuts",
+          "soy",
+          "milk",
+          "nuts",
+          "celery",
+          "mustard",
+          "sesame",
+          "sulphites",
+          "lupin",
+          "molluscs"
+        ]
+      }
+    },
+    "flavor_enhancers": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 128 }
+    },
+    "dietary_flags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "vegetarian",
+          "vegan",
+          "halal",
+          "kosher",
+          "gluten_free",
+          "dairy_free",
+          "nut_free",
+          "organic"
+        ]
+      }
+    },
+    "additives": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 128 }
+    },
+    "ingredients_text": { "type": "string" },
+    "country_of_origin": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 2,
+      "pattern": "^[A-Z]{2}$"
+    },
+    "certifications": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "organic",
+          "halal",
+          "kosher",
+          "msc",
+          "asc",
+          "fair_trade",
+          "protected_origin",
+          "other"
+        ]
+      }
+    },
+    "nutrition_per_100": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "basis": { "type": "string", "enum": ["g", "ml"] },
+        "energy_kcal": { "type": "number", "minimum": 0 },
+        "energy_kj": { "type": "number", "minimum": 0 },
+        "fat_g": { "type": "number", "minimum": 0 },
+        "saturates_g": { "type": "number", "minimum": 0 },
+        "carbohydrate_g": { "type": "number", "minimum": 0 },
+        "sugars_g": { "type": "number", "minimum": 0 },
+        "protein_g": { "type": "number", "minimum": 0 },
+        "fiber_g": { "type": "number", "minimum": 0 },
+        "salt_g": { "type": "number", "minimum": 0 }
+      }
+    },
+    "substitute_skus": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 128 }
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

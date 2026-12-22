@@ -1,0 +1,473 @@
+[
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1",
+    "sku": "veg-tomato-roma",
+    "name": "Roma tomatoes",
+    "name_de": "Roma-Tomaten",
+    "kind": "ingredient",
+    "category": "produce",
+    "subcategory": "fruiting vegetables",
+    "base_unit": "kg",
+    "priority": 1,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1",
+    "supplier_sku": "FF-TOM-ROMA",
+    "units": {
+      "purchase_unit": "kg",
+      "pack_size": 5,
+      "recipe_unit": "g",
+      "yield_percent": 92,
+      "edible_portion_percent": 95,
+      "catch_weight": false
+    },
+    "costing": {
+      "unit_price": 18000,
+      "currency": "IDR",
+      "price_unit": "kg",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-21"
+    },
+    "purchasing": {
+      "min_order_qty": 5,
+      "order_multiple": 5,
+      "lead_time_days": 1
+    },
+    "storage": {
+      "zone": "walk_in_cooler",
+      "temp_min_c": 8,
+      "temp_max_c": 12,
+      "shelf_life_days": 7,
+      "requires_lot_tracking": true,
+      "requires_expiry_tracking": true,
+      "receiving_temp_max_c": 14,
+      "haccp_notes": "Reject bruised or leaking fruit. Keep off the floor."
+    },
+    "stock_policy": {
+      "par_level": 15,
+      "reorder_point": 8,
+      "max_qty": 25,
+      "count_unit": "kg"
+    },
+    "allergens": [],
+    "traces": [],
+    "flavor_enhancers": [],
+    "dietary_flags": ["vegetarian", "vegan", "gluten_free", "dairy_free", "nut_free"],
+    "country_of_origin": "ID",
+    "nutrition_per_100": {
+      "basis": "g",
+      "energy_kcal": 18,
+      "energy_kj": 74,
+      "fat_g": 0.2,
+      "saturates_g": 0,
+      "carbohydrate_g": 3.9,
+      "sugars_g": 2.6,
+      "protein_g": 0.9,
+      "fiber_g": 1.2,
+      "salt_g": 0.01
+    },
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-21T09:30:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb2",
+    "sku": "meat-chicken-breast",
+    "name": "Chicken breast",
+    "name_de": "Hähnchenbrust",
+    "kind": "ingredient",
+    "category": "poultry",
+    "base_unit": "kg",
+    "priority": 1,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa2",
+    "supplier_sku": "VP-CB-FILLET",
+    "units": {
+      "purchase_unit": "kg",
+      "pack_size": 2,
+      "recipe_unit": "g",
+      "yield_percent": 88,
+      "edible_portion_percent": 100,
+      "catch_weight": true
+    },
+    "costing": {
+      "unit_price": 65000,
+      "currency": "IDR",
+      "price_unit": "kg",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-20"
+    },
+    "purchasing": {
+      "min_order_qty": 4,
+      "order_multiple": 2,
+      "lead_time_days": 1
+    },
+    "storage": {
+      "zone": "walk_in_cooler",
+      "temp_min_c": 0,
+      "temp_max_c": 4,
+      "shelf_life_days": 3,
+      "shelf_life_after_open_days": 1,
+      "requires_lot_tracking": true,
+      "requires_expiry_tracking": true,
+      "receiving_temp_max_c": 4,
+      "haccp_notes": "Receive at or below 4°C. Keep raw poultry below ready-to-eat foods."
+    },
+    "stock_policy": {
+      "par_level": 10,
+      "reorder_point": 4,
+      "max_qty": 16,
+      "count_unit": "kg"
+    },
+    "allergens": [],
+    "traces": [],
+    "flavor_enhancers": [],
+    "dietary_flags": ["halal", "gluten_free", "dairy_free"],
+    "country_of_origin": "ID",
+    "certifications": ["halal"],
+    "nutrition_per_100": {
+      "basis": "g",
+      "energy_kcal": 120,
+      "energy_kj": 502,
+      "fat_g": 2.6,
+      "saturates_g": 0.7,
+      "carbohydrate_g": 0,
+      "sugars_g": 0,
+      "protein_g": 23,
+      "fiber_g": 0,
+      "salt_g": 0.1
+    },
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-20T08:00:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb3",
+    "sku": "dairy-coconut-400ml",
+    "name": "Coconut milk",
+    "name_de": "Kokosmilch",
+    "brand": "Island Goods",
+    "kind": "ingredient",
+    "category": "beverages",
+    "subcategory": "plant milk",
+    "base_unit": "pcs",
+    "priority": 2,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa3",
+    "supplier_sku": "IG-COCO-400",
+    "units": {
+      "purchase_unit": "case",
+      "pack_size": 24,
+      "units_per_pack": 24,
+      "recipe_unit": "ml",
+      "density_g_per_ml": 0.97,
+      "yield_percent": 100,
+      "catch_weight": false
+    },
+    "costing": {
+      "unit_price": 8500,
+      "currency": "IDR",
+      "price_unit": "pcs",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-18"
+    },
+    "purchasing": {
+      "min_order_qty": 24,
+      "order_multiple": 24,
+      "lead_time_days": 2
+    },
+    "storage": {
+      "zone": "dry_store",
+      "temp_min_c": 10,
+      "temp_max_c": 25,
+      "shelf_life_days": 365,
+      "shelf_life_after_open_days": 2,
+      "requires_lot_tracking": true,
+      "requires_expiry_tracking": true,
+      "haccp_notes": "Refrigerate after opening. Discard if the can is swollen."
+    },
+    "stock_policy": {
+      "par_level": 48,
+      "reorder_point": 24,
+      "max_qty": 72,
+      "count_unit": "pcs"
+    },
+    "allergens": [],
+    "traces": [],
+    "flavor_enhancers": [],
+    "dietary_flags": ["vegetarian", "vegan", "gluten_free", "dairy_free"],
+    "ingredients_text": "Coconut extract, water, stabilizer (guar gum).",
+    "country_of_origin": "ID",
+    "nutrition_per_100": {
+      "basis": "ml",
+      "energy_kcal": 150,
+      "fat_g": 15,
+      "saturates_g": 13.5,
+      "carbohydrate_g": 2.8,
+      "sugars_g": 2.2,
+      "protein_g": 1.6,
+      "salt_g": 0.03
+    },
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-18T14:00:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb4",
+    "sku": "grain-jasmine",
+    "name": "Jasmine rice",
+    "name_de": "Jasminreis",
+    "kind": "ingredient",
+    "category": "grains",
+    "base_unit": "kg",
+    "priority": 1,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa4",
+    "supplier_sku": "RH-JAS-25",
+    "units": {
+      "purchase_unit": "pack",
+      "pack_size": 25,
+      "recipe_unit": "g",
+      "yield_percent": 100,
+      "catch_weight": false
+    },
+    "costing": {
+      "unit_price": 14000,
+      "currency": "IDR",
+      "price_unit": "kg",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-15"
+    },
+    "purchasing": {
+      "min_order_qty": 25,
+      "order_multiple": 25,
+      "lead_time_days": 2
+    },
+    "storage": {
+      "zone": "dry_store",
+      "temp_min_c": 10,
+      "temp_max_c": 25,
+      "humidity_max_percent": 65,
+      "shelf_life_days": 365,
+      "requires_lot_tracking": false,
+      "requires_expiry_tracking": false,
+      "haccp_notes": "Keep sealed and off the floor. Check for pests on receipt."
+    },
+    "stock_policy": {
+      "par_level": 50,
+      "reorder_point": 25,
+      "max_qty": 100,
+      "count_unit": "kg"
+    },
+    "allergens": [],
+    "traces": ["gluten"],
+    "flavor_enhancers": [],
+    "dietary_flags": ["vegetarian", "vegan", "gluten_free", "dairy_free", "nut_free"],
+    "country_of_origin": "TH",
+    "nutrition_per_100": {
+      "basis": "g",
+      "energy_kcal": 356,
+      "fat_g": 0.6,
+      "carbohydrate_g": 79,
+      "sugars_g": 0.1,
+      "protein_g": 7.1,
+      "fiber_g": 1.3,
+      "salt_g": 0
+    },
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-15T11:00:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5",
+    "sku": "veg-shallot",
+    "name": "Shallots",
+    "name_de": "Schalotten",
+    "kind": "ingredient",
+    "category": "produce",
+    "subcategory": "alliums",
+    "base_unit": "kg",
+    "priority": 1,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1",
+    "supplier_sku": "FF-SHALLOT",
+    "units": {
+      "purchase_unit": "kg",
+      "pack_size": 5,
+      "recipe_unit": "g",
+      "yield_percent": 85,
+      "edible_portion_percent": 90,
+      "catch_weight": false
+    },
+    "costing": {
+      "unit_price": 32000,
+      "currency": "IDR",
+      "price_unit": "kg",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-19"
+    },
+    "purchasing": {
+      "min_order_qty": 5,
+      "order_multiple": 5,
+      "lead_time_days": 1
+    },
+    "storage": {
+      "zone": "dry_store",
+      "temp_min_c": 10,
+      "temp_max_c": 18,
+      "humidity_max_percent": 70,
+      "shelf_life_days": 21,
+      "requires_lot_tracking": true,
+      "requires_expiry_tracking": true,
+      "haccp_notes": "Keep dry and ventilated. Discard sprouted or moldy bulbs."
+    },
+    "stock_policy": {
+      "par_level": 8,
+      "reorder_point": 4,
+      "max_qty": 15,
+      "count_unit": "kg"
+    },
+    "allergens": [],
+    "traces": [],
+    "flavor_enhancers": [],
+    "dietary_flags": ["vegetarian", "vegan", "gluten_free", "dairy_free", "nut_free"],
+    "country_of_origin": "ID",
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-19T07:45:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb6",
+    "sku": "seafood-salmon",
+    "name": "Salmon fillet",
+    "name_de": "Lachsfilet",
+    "kind": "ingredient",
+    "category": "seafood",
+    "base_unit": "kg",
+    "priority": 1,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa5",
+    "supplier_sku": "OC-SAL-FILLET",
+    "units": {
+      "purchase_unit": "kg",
+      "pack_size": 1,
+      "recipe_unit": "g",
+      "yield_percent": 90,
+      "edible_portion_percent": 95,
+      "catch_weight": true
+    },
+    "costing": {
+      "unit_price": 220000,
+      "currency": "IDR",
+      "price_unit": "kg",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-21"
+    },
+    "purchasing": {
+      "min_order_qty": 2,
+      "order_multiple": 1,
+      "lead_time_days": 1
+    },
+    "storage": {
+      "zone": "walk_in_cooler",
+      "temp_min_c": 0,
+      "temp_max_c": 2,
+      "shelf_life_days": 2,
+      "shelf_life_after_open_days": 1,
+      "requires_lot_tracking": true,
+      "requires_expiry_tracking": true,
+      "receiving_temp_max_c": 2,
+      "haccp_notes": "Reject if flesh is dull, sticky, or smells ammoniac. Keep on ice."
+    },
+    "stock_policy": {
+      "par_level": 4,
+      "reorder_point": 2,
+      "max_qty": 6,
+      "count_unit": "kg"
+    },
+    "allergens": ["fish"],
+    "traces": [],
+    "flavor_enhancers": [],
+    "dietary_flags": ["gluten_free", "dairy_free"],
+    "country_of_origin": "NO",
+    "certifications": ["asc"],
+    "nutrition_per_100": {
+      "basis": "g",
+      "energy_kcal": 208,
+      "fat_g": 13,
+      "saturates_g": 3.1,
+      "carbohydrate_g": 0,
+      "protein_g": 20,
+      "salt_g": 0.1
+    },
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-21T07:00:00Z"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb7",
+    "sku": "oil-palm",
+    "name": "Cooking oil",
+    "name_de": "Speiseöl",
+    "kind": "ingredient",
+    "category": "oils",
+    "base_unit": "L",
+    "priority": 2,
+    "recipe_eligible": true,
+    "active": true,
+    "default_supplier_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa6",
+    "supplier_sku": "KS-OIL-PALM-10",
+    "units": {
+      "purchase_unit": "can",
+      "pack_size": 10,
+      "recipe_unit": "ml",
+      "density_g_per_ml": 0.91,
+      "yield_percent": 100,
+      "catch_weight": false
+    },
+    "costing": {
+      "unit_price": 22000,
+      "currency": "IDR",
+      "price_unit": "L",
+      "vat_rate": 11,
+      "last_purchased_at": "2026-03-21"
+    },
+    "purchasing": {
+      "min_order_qty": 10,
+      "order_multiple": 10,
+      "lead_time_days": 2
+    },
+    "storage": {
+      "zone": "dry_store",
+      "temp_min_c": 10,
+      "temp_max_c": 25,
+      "shelf_life_days": 365,
+      "shelf_life_after_open_days": 90,
+      "requires_lot_tracking": false,
+      "requires_expiry_tracking": false,
+      "haccp_notes": "Keep away from heat. Filter fryer oil on the house schedule."
+    },
+    "stock_policy": {
+      "par_level": 20,
+      "reorder_point": 10,
+      "max_qty": 40,
+      "count_unit": "L"
+    },
+    "allergens": [],
+    "traces": [],
+    "flavor_enhancers": [],
+    "dietary_flags": ["vegetarian", "vegan", "gluten_free", "dairy_free", "nut_free"],
+    "ingredients_text": "Refined palm oil.",
+    "country_of_origin": "ID",
+    "nutrition_per_100": {
+      "basis": "ml",
+      "energy_kcal": 828,
+      "fat_g": 91,
+      "saturates_g": 45,
+      "carbohydrate_g": 0,
+      "protein_g": 0,
+      "salt_g": 0
+    },
+    "created_at": "2026-01-20T08:00:00Z",
+    "updated_at": "2026-03-21T16:00:00Z"
+  }
+]

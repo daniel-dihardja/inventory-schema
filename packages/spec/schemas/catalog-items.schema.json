@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "catalog-items.schema.json",
+  "title": "InventoryCatalogItemsFile",
+  "type": "array",
+  "minItems": 0,
+  "items": { "$ref": "catalog-item.schema.json" }
+}

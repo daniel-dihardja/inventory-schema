@@ -14,7 +14,14 @@ export function App() {
             the kitchen example, validates it against the schemas, then renders the board.
           </p>
         </header>
-        <BoardView board={state.board} items={state.items} events={state.events} />
+        <BoardView
+          board={state.board}
+          suppliers={state.suppliers}
+          catalogItems={state.catalogItems}
+          recipes={state.recipes}
+          items={state.items}
+          events={state.events}
+        />
       </main>
     )
   } catch (error) {

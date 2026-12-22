@@ -1,0 +1,144 @@
+[
+  {
+    "id": "cccccccc-cccc-4ccc-8ccc-ccccccccccc1",
+    "sku": "dish-coconut-rice",
+    "name": "Coconut rice",
+    "name_de": "Kokosreis",
+    "kind": "dish",
+    "yield_qty": 4,
+    "yield_unit": "portion",
+    "components": [
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb4",
+        "quantity": 300,
+        "unit": "g",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb3",
+        "quantity": 400,
+        "unit": "ml",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5",
+        "quantity": 40,
+        "unit": "g",
+        "role": "garnish"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb7",
+        "quantity": 30,
+        "unit": "ml",
+        "role": "ingredient"
+      }
+    ],
+    "steps": [
+      { "order": 1, "instruction": "Rinse the rice until the water runs clear. Drain well." },
+      {
+        "order": 2,
+        "instruction": "Simmer the rice with the coconut milk and 150 ml water, covered, for 15 minutes."
+      },
+      { "order": 3, "instruction": "Rest off the heat for 10 minutes, then fluff." },
+      { "order": 4, "instruction": "Slice the shallots thin and fry in the oil until golden." },
+      { "order": 5, "instruction": "Plate the rice and top with the fried shallots." }
+    ],
+    "notes": "Hold hot above 63°C for up to 2 hours.",
+    "active": true,
+    "created_at": "2026-03-01T09:00:00Z",
+    "updated_at": "2026-03-21T10:00:00Z"
+  },
+  {
+    "id": "cccccccc-cccc-4ccc-8ccc-ccccccccccc2",
+    "sku": "dish-tomato-chicken",
+    "name": "Tomato chicken",
+    "name_de": "Tomatenhähnchen",
+    "kind": "dish",
+    "yield_qty": 4,
+    "yield_unit": "portion",
+    "components": [
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb2",
+        "quantity": 600,
+        "unit": "g",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1",
+        "quantity": 500,
+        "unit": "g",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5",
+        "quantity": 80,
+        "unit": "g",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb7",
+        "quantity": 30,
+        "unit": "ml",
+        "role": "ingredient"
+      }
+    ],
+    "steps": [
+      { "order": 1, "instruction": "Cut the chicken into 3 cm pieces." },
+      { "order": 2, "instruction": "Dice the tomatoes and slice the shallots." },
+      { "order": 3, "instruction": "Sear the chicken in the oil until browned. Remove from the pan." },
+      { "order": 4, "instruction": "Soften the shallots, add the tomatoes, and cook down for 8 minutes." },
+      {
+        "order": 5,
+        "instruction": "Return the chicken and simmer until the core reaches 75°C."
+      }
+    ],
+    "active": true,
+    "created_at": "2026-03-01T09:00:00Z",
+    "updated_at": "2026-03-20T15:00:00Z"
+  },
+  {
+    "id": "cccccccc-cccc-4ccc-8ccc-ccccccccccc3",
+    "sku": "dish-salmon-tomato",
+    "name": "Seared salmon with tomato and shallot",
+    "name_de": "Gebratener Lachs mit Tomate und Schalotte",
+    "kind": "dish",
+    "yield_qty": 1,
+    "yield_unit": "portion",
+    "components": [
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb6",
+        "quantity": 160,
+        "unit": "g",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1",
+        "quantity": 80,
+        "unit": "g",
+        "role": "ingredient"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5",
+        "quantity": 15,
+        "unit": "g",
+        "role": "garnish"
+      },
+      {
+        "catalog_item_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb7",
+        "quantity": 10,
+        "unit": "ml",
+        "role": "ingredient"
+      }
+    ],
+    "steps": [
+      { "order": 1, "instruction": "Pat the salmon dry and season." },
+      { "order": 2, "instruction": "Sear skin side down in the oil for 4 minutes, then turn for 1 minute." },
+      { "order": 3, "instruction": "Warm the diced tomatoes with the sliced shallots." },
+      { "order": 4, "instruction": "Plate the tomatoes and set the salmon on top." }
+    ],
+    "notes": "Contains fish.",
+    "active": true,
+    "created_at": "2026-03-05T09:00:00Z",
+    "updated_at": "2026-03-21T11:00:00Z"
+  }
+]

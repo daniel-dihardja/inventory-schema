@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "recipe.schema.json",
+  "title": "InventoryRecipe",
+  "description": "Recipe master. A recipe lists the catalog items and quantities that produce a dish, prep, or beverage.",
+  "type": "object",
+  "required": [
+    "id",
+    "sku",
+    "name",
+    "kind",
+    "yield_qty",
+    "yield_unit",
+    "components",
+    "active",
+    "created_at",
+    "updated_at"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": { "kind": { "const": "prep" } },
+        "required": ["kind"]
+      },
+      "then": { "required": ["output_catalog_item_id"] }
+    }
+  ],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "sku": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "name_de": { "type": "string", "minLength": 1, "maxLength": 255 },
+    "kind": {
+      "type": "string",
+      "enum": ["dish", "prep", "beverage", "other"]
+    },
+    "yield_qty": { "type": "number", "exclusiveMinimum": 0 },
+    "yield_unit": {
+      "type": "string",
+      "enum": [
+        "kg",
+        "g",
+        "L",
+        "ml",
+        "pcs",
+        "bunch",
+        "clove",
+        "can",
+        "bottle",
+        "pack",
+        "case",
+        "tray",
+        "portion"
+      ]
+    },
+    "output_catalog_item_id": { "type": "string", "format": "uuid" },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["catalog_item_id", "quantity", "unit"],
+        "properties": {
+          "catalog_item_id": { "type": "string", "format": "uuid" },
+          "quantity": { "type": "number", "exclusiveMinimum": 0 },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "g",
+              "L",
+              "ml",
+              "pcs",
+              "bunch",
+              "clove",
+              "can",
+              "bottle",
+              "pack",
+              "case",
+              "tray",
+              "portion"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": ["ingredient", "garnish", "packaging", "sub_recipe"]
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["order", "instruction"],
+        "properties": {
+          "order": { "type": "integer", "minimum": 1 },
+          "instruction": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "notes": { "type": "string" },
+    "active": { "type": "boolean" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

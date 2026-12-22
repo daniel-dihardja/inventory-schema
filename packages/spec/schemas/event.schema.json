@@ -8,10 +8,31 @@
     "type",
     "at",
     "item_id",
+    "from_stage_id",
     "to_stage_id",
     "stage_props"
   ],
   "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": { "type": { "const": "item_created" } },
+        "required": ["type"]
+      },
+      "then": { "properties": { "from_stage_id": { "type": "null" } } }
+    },
+    {
+      "if": {
+        "properties": { "type": { "enum": ["item_moved", "item_updated"] } },
+        "required": ["type"]
+      },
+      "then": {
+        "properties": {
+          "from_stage_id": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  ],
   "properties": {
     "id": { "type": "string", "format": "uuid" },
     "type": {
@@ -21,13 +42,12 @@
     "at": { "type": "string", "format": "date-time" },
     "item_id": { "type": "string", "format": "uuid" },
     "from_stage_id": {
-      "type": ["string", "null"],
-      "minLength": 1
+      "type": ["string", "null"]
     },
     "to_stage_id": { "type": "string", "minLength": 1 },
     "stage_props": { "type": "object" },
     "item_snapshot": {
-      "type": ["object", "null"]
+      "type": "object"
     }
   }
 }

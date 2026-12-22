@@ -4,5 +4,5 @@
   "title": "InventoryItemsFile",
   "type": "array",
   "minItems": 0,
-  "items": { "type": "object" }
+  "items": { "$ref": "item.schema.json" }
 }
