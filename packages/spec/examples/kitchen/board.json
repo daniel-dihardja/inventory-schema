@@ -1,6 +1,6 @@
 {
   "id": "kitchen_receiving_v1",
-  "version": 3,
+  "version": 4,
   "label": "Kitchen receiving",
   "initial_stage_id": "delivered",
   "stages": [
@@ -84,6 +84,20 @@
         },
         "additionalProperties": false
       }
+    },
+    {
+      "id": "archive",
+      "label": "Archive",
+      "order": 6,
+      "props_schema": {
+        "type": "object",
+        "required": ["archived_at"],
+        "properties": {
+          "archived_at": { "type": "string", "format": "date-time" },
+          "reason": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
     }
   ],
   "transitions": [
@@ -91,6 +105,8 @@
     ["quality_check", "store"],
     ["store", "preparation"],
     ["quality_check", "return"],
-    ["store", "return"]
+    ["store", "return"],
+    ["preparation", "archive"],
+    ["return", "archive"]
   ]
 }

@@ -4,7 +4,7 @@
 
 ## Kanban-inspired inventory
 
-These specs are modeled after a **kanban board**. In kanban, work items move through columns (stages) along allowed transitions, carrying whatever details matter in each column. An inventory system behaves the same way: stock items move through lifecycle stages (e.g. delivered → quality check → store → preparation), and each stage can require its own fields.
+These specs are modeled after a **kanban board**. In kanban, work items move through columns (stages) along allowed transitions, carrying whatever details matter in each column. An inventory system behaves the same way: stock items move through lifecycle stages (e.g. delivered → quality check → store → preparation → archive), and each stage can require its own fields.
 
 | Kanban | Inventory |
 | --- | --- |
@@ -54,7 +54,7 @@ An inventory instance has six files.
 - **`suppliers.json`** is the vendor master. It holds contacts, terms, delivery days, and lead time.
 - **`catalog-items.json`** is the product master that the restaurant buys and uses.
 - **`recipes.json`** is the recipe master. Each recipe has a yield, components, and optional steps.
-- **`board.json`** holds stages, transitions, the initial stage, and a `props_schema` for each stage.
+- **`board.json`** holds stages, transitions, the initial stage, and a `props_schema` for each stage. The kitchen example closes finished lots in an `archive` stage.
 - **`items.json`** holds current tracked stock. Each item has a catalog link, quantity, stage, and stage props.
 - **`events.jsonl`** is append-only history of `item_created`, `item_moved`, and `item_updated` events. A create event uses a null `from_stage_id`. A move or update event uses a stage id. An update keeps the item on the same stage.
 
